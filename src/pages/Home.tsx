@@ -7,13 +7,18 @@ const Home: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Sensores - Challenge 07</IonTitle>
+          <IonTitle>Challenge 08 · Sensores</IonTitle>
         </IonToolbar>
       </IonHeader>
 
       <IonContent className="ion-padding">
         <h2>Selecciona un sensor:</h2>
-        <IonButton expand="block" routerLink="/geolocation"> Geolocalización </IonButton>
+        <IonButton expand="block" routerLink="/geolocation" color="primary">
+          Reto 08 · Seguimiento inteligente
+        </IonButton>
+        <IonButton expand="block" routerLink="/history" color="primary" fill="outline">
+          Historial de rutas (JSON)
+        </IonButton>
         <IonButton expand="block" routerLink="/accelerometer"> Acelerómetro </IonButton>
         <IonButton expand="block" routerLink="/haptics"> Vibración (Haptics) </IonButton>
         <IonButton expand="block" routerLink="/camera" color="tertiary"> Cámara </IonButton>

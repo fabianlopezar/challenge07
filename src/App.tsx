@@ -29,6 +29,7 @@ import DevicePage from './pages/DevicePage';
 import FilesystemPage from './pages/FilesystemPage';
 import LocalNotifPage from './pages/LocalNotifPage';
 import PushNotifPage from './pages/PushNotifPage';
+import HistoryPage from './pages/HistoryPage';
 
 setupIonicReact();
 
@@ -45,6 +46,7 @@ const App: React.FC = () => (
         <Route exact path="/filesystem"> <FilesystemPage /> </Route>
         <Route exact path="/local-notifications"> <LocalNotifPage /> </Route>
         <Route exact path="/push-notifications"> <PushNotifPage /> </Route>
+        <Route exact path="/history"> <HistoryPage /> </Route>
         <Route exact path="/">
           <Redirect to="/home" />
         </Route>
